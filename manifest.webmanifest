@@ -1,0 +1,11 @@
+{
+  "name": "Teyvat Companion",
+  "short_name": "Teyvat",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f3fb",
+  "theme_color": "#f7f3fb",
+  "description": "Your personal Genshin Impact companion",
+  "icons": []
+}

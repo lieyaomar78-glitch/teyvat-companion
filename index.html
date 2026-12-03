@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f7f3fb"><meta name="description" content="Teyvat Companion — your Genshin Impact companion">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+<title>Teyvat Companion</title>
+</head>
+<body>
+<div class="app-shell">
+<header class="top">
+  <div class="brand"><div class="brand-icon">✦</div><div><b>TEYVAT COMPANION</b><small>Your all-in-one Genshin hub</small></div></div>
+  <div class="top-actions"><button aria-label="Notifications" title="Notifications">♧</button><button aria-label="Settings" title="Settings">⚙</button></div>
+</header>
+<main>
+<section class="welcome">
+  <div class="welcome-copy"><span class="eyebrow">WELCOME, TRAVELER</span><h1>Your journey<br><em>starts here.</em></h1><p>Everything you need for your Teyvat adventure, in one place.</p></div>
+  <div class="floating-star">✧</div><div class="mascot">✦</div>
+</section>
+
+<section class="shortcut-grid" aria-label="Quick navigation">
+  <button class="shortcut" data-go="codes"><span class="shortcut-icon blue">✧</span><b>Codes</b><small>Redeem rewards</small></button>
+  <button class="shortcut" data-go="map"><span class="shortcut-icon teal">⌖</span><b>Map</b><small>Explore Teyvat</small></button>
+  <button class="shortcut" data-go="builds"><span class="shortcut-icon violet">⚔</span><b>Builds</b><small>Character guides</small></button>
+  <button class="shortcut" data-go="quests"><span class="shortcut-icon gold">▤</span><b>Quests</b><small>Track your journey</small></button>
+  <button class="shortcut" data-go="characters"><span class="shortcut-icon rose">♙</span><b>Characters</b><small>Roster & stats</small></button>
+  <button class="shortcut" data-go="more"><span class="shortcut-icon teal">✿</span><b>Artifacts</b><small>Sets & stats</small></button>
+  <button class="shortcut" data-go="more"><span class="shortcut-icon gold">⚒</span><b>Weapons</b><small>Weapon library</small></button>
+  <button class="shortcut" data-go="more"><span class="shortcut-icon blue">▣</span><b>Events</b><small>What's happening</small></button>
+</section>
+
+<section class="promo-card">
+  <div><span class="eyebrow light">YOUR ADVENTURE DESK</span><h2>Stay ready for<br>what's next.</h2><p>Guides, updates and rewards — together.</p></div>
+  <div class="promo-gem">✧</div>
+</section>
+
+<section class="content-section" id="home-codes">
+  <div class="section-title"><div><span class="eyebrow">DON'T MISS OUT</span><h2>Redemption codes</h2></div><button class="view-link" data-go="codes">View all →</button></div>
+  <div class="empty-card"><div class="empty-icon">🎁</div><div><b>Live code feed coming next</b><p>We'll connect verified sources, expiry checks and notifications. No made-up active codes.</p></div></div>
+  <a class="official-link" href="https://genshin.hoyoverse.com/en/gift" target="_blank" rel="noopener">Open official redemption page ↗</a>
+</section>
+
+<section class="content-section">
+  <div class="section-title"><div><span class="eyebrow">QUICK ACCESS</span><h2>Explore & learn</h2></div></div>
+  <a class="resource-card" href="https://genshin-impact-map.appsample.com/" target="_blank" rel="noopener"><span class="resource-icon">🗺️</span><span><b>AppSample Interactive Map</b><small>Chest · Oculi · puzzles · collectibles</small></span><strong>↗</strong></a>
+  <a class="resource-card" href="https://game8.co/games/Genshin-Impact" target="_blank" rel="noopener"><span class="resource-icon">⚔️</span><span><b>Game8 Genshin Guides</b><small>Builds · weapons · quests · walkthroughs</small></span><strong>↗</strong></a>
+</section>
+
+<section class="panel" id="codes"><div class="section-title"><div><span class="eyebrow">REWARDS & REDEMPTION</span><h2>Code tracker</h2></div><span class="pill">Coming next</span></div><div class="empty-card"><div class="empty-icon">✧</div><div><b>Verified code feed is not connected yet</b><p>Next milestone: official/community source checks, code expiry labels, copy button and Android notifications.</p></div></div><a class="official-link" href="https://genshin.hoyoverse.com/en/gift" target="_blank" rel="noopener">Redeem on HoYoverse ↗</a></section>
+<section class="panel" id="map"><div class="section-title"><div><span class="eyebrow">EXPLORE TEYVAT</span><h2>Interactive map</h2></div></div><p class="body-copy">Open the map source below. We will investigate supported progress export/import before building our own synced map layer.</p><a class="resource-card" href="https://genshin-impact-map.appsample.com/" target="_blank" rel="noopener"><span class="resource-icon">🗺️</span><span><b>AppSample Interactive Map</b><small>Open map in a new tab</small></span><strong>↗</strong></a></section>
+<section class="panel" id="builds"><div class="section-title"><div><span class="eyebrow">BUILD YOUR TEAM</span><h2>Build library</h2></div></div><p class="body-copy">Character builds, weapon choices, artifact main stats, talent priority and team suggestions will live here.</p><a class="resource-card" href="https://game8.co/games/Genshin-Impact" target="_blank" rel="noopener"><span class="resource-icon">⚔️</span><span><b>Game8 Genshin Guides</b><small>Open guide source</small></span><strong>↗</strong></a></section>
+<section class="panel" id="quests"><div class="section-title"><div><span class="eyebrow">YOUR ADVENTURE LOG</span><h2>Quest notes</h2></div></div><p class="body-copy">Personal checklist saved on this device. It does not detect in-game quest completion automatically.</p><form id="questForm" class="quest-form"><input id="questInput" maxlength="90" placeholder="Add a quest or objective…" required><button class="add-btn">Add</button></form><div id="questList" class="quest-list"></div></section>
+<section class="panel" id="characters"><div class="section-title"><div><span class="eyebrow">YOUR ROSTER</span><h2>Characters</h2></div></div><p class="body-copy">Character database and account roster connection will be added in a later phase.</p></section>
+<section class="panel" id="more"><div class="section-title"><div><span class="eyebrow">MORE FROM TEYVAT</span><h2>Weapons, artifacts & events</h2></div></div><p class="body-copy">These libraries are planned for upcoming versions.</p></section>
+</main>
+<nav class="bottom-nav">
+<button class="nav-item active" data-tab="home"><span>⌂</span><small>Home</small></button>
+<button class="nav-item" data-tab="codes"><span>♧</span><small>Codes</small></button>
+<button class="nav-item" data-tab="map"><span>⌖</span><small>Map</small></button>
+<button class="nav-item" data-tab="builds"><span>⚔</span><small>Builds</small></button>
+<button class="nav-item" data-tab="more"><span>▦</span><small>More</small></button>
+</nav>
+</div>
+<script src="app.js"></script>
+</body></html>
